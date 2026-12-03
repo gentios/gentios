@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Gentian 👋
 
-<!--
-**gentios/gentios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering leader with 12+ years in software, based in Skopje, North Macedonia.
 
-Here are some ideas to get you started:
+- 🏗️ Co-founder of **Infinitcode**: built and led a team that grew from 5 to 25 engineers, designers and QA, running 5 to 6 client projects in parallel
+- 🤖 Built **Infinitcode.ai**, an AI code review product with a multi-agent architecture (pre-seed from Plug and Play)
+- 🚀 Built **Vulos** from scratch (acquired)
+- 💳 Earlier: blockchain team lead on the **Eidoo** crypto card and wallet (Ethereum)
+- 🟢 Emeritus member of the **Node.js Package Maintenance** team ([nodejs/package-maintenance](https://github.com/nodejs/package-maintenance))
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** TypeScript · Node.js · Python (Django) · Postgres · AWS
+
+📫 [LinkedIn](https://linkedin.com/in/gentianelmazi) · elmazi.gentian@gmail.com
+
